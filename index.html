@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Task Board</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="board">
+    <header class="board-header">
+      <h1>Task Dashboard</h1>
+      <p>Keep track of your study checklist for the week.</p>
+    </header>
+
+    <div class="board-actions">
+      <button id="loadTasksBtn" type="button">Load Tasks</button>
+    </div>
+
+    <p id="statusMessage" aria-live="polite"></p>
+    <div id="taskList"></div>
+  </main>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
